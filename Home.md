@@ -5,6 +5,3 @@ As this repository is meant to hold my individual solutions to the *freeCodeCamp
 All solutions you find here have already been submitted and passed the tests.
 
 Mind the principles of good scientific practice.
-
----
-**Disclaimer**: For official information visit <sub>[<img alt="freeCodeCamp" src="https://cdn.freecodecamp.org/platform/universal/fcc_primary.svg" height="15">](https://www.freecodecamp.org "freeCodeCamp official website")</sub>.
