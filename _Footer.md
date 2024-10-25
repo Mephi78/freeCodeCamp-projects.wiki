@@ -1,0 +1,2 @@
+---
+**Disclaimer**: For official information visit <sub>[<img alt="freeCodeCamp" src="https://cdn.freecodecamp.org/platform/universal/fcc_primary.svg" height="15">](https://www.freecodecamp.org "freeCodeCamp official website")</sub>.
