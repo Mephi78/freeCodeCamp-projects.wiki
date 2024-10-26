@@ -9,7 +9,8 @@ Mind the principles of good scientific practice.
 
 ## Table of content
 > The links below will render the examples in your browser.  
-> Opening the links in a new tab is recommended (right click on the link > Open link in new tab).
+> Opening the examples in a new browser tab is recommended.  
+> *Right click on the link > Open link in new tab*
 
 1 Responsive Webdesign
 - [1-1 Survey Form](https://html-preview.github.io/?url=https://github.com/Mephi78/freeCodeCamp/blob/main/1_ResponsiveWebdesign/1-1_SurveyForm/index.html)
