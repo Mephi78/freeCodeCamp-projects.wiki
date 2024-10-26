@@ -1,0 +1,1 @@
+Here goes a list of bonus projects I created to practice what I've learned at fCC.
