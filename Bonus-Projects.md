@@ -1,1 +1,2 @@
-Here goes a list of bonus projects I created to practice what I've learned at fCC.
+> Here goes a list of bonus projects I created to practice what I've learned at <sub>[<img alt="freeCodeCamp" src="https://cdn.freecodecamp.org/platform/universal/fcc_primary.svg" height="14">](https://www.freecodecamp.org "freeCodeCamp official website")</sub>.  
+> Opening the examples in separate browser tab is recommended.
