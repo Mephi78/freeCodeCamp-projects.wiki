@@ -8,7 +8,7 @@ Mind the principles of good scientific practice.
 > For official information visit <sub>[<img alt="freeCodeCamp" src="https://cdn.freecodecamp.org/platform/universal/fcc_primary.svg" height="18">](https://www.freecodecamp.org "freeCodeCamp official website")</sub>.
 
 ## Table of content
-> Clicking the links below will render the examples in your browser.  
+> The links below will render the examples in your browser.  
 > Opening the links in a new tab is recommended (right click on the link > Open link in new tab).
 
 1 Responsive Webdesign
