@@ -8,9 +8,9 @@ Mind the principles of good scientific practice.
 
 > For official information visit <sub>[<img alt="freeCodeCamp" src="https://cdn.freecodecamp.org/platform/universal/fcc_primary.svg" height="18">](https://www.freecodecamp.org "freeCodeCamp official website")</sub>.
 
-## Table of contents
+## Table of content
 1 Responsive Webdesign
-- [1-1 Survey Form](../../1_ResponsiveWebdesign/1-1_SurveyForm/)
+- [1-1 Survey Form](../../blob/main/1_ResponsiveWebdesign/1-1_SurveyForm/)
 - 1-2 Tribute Page
 - 1-3 Technical Documentation Page
 - 1-4 Product Landing Page
