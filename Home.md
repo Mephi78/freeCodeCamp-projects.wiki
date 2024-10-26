@@ -9,9 +9,11 @@ Mind the principles of good scientific practice.
 > For official information visit <sub>[<img alt="freeCodeCamp" src="https://cdn.freecodecamp.org/platform/universal/fcc_primary.svg" height="18">](https://www.freecodecamp.org "freeCodeCamp official website")</sub>.
 
 ## Table of content
+> Clicking the links below will render the examples in your browser.  
+> Consider opening the links in a new tab (right click on the link > Open link in new tab).
+
 1 Responsive Webdesign
 - [1-1 Survey Form](https://html-preview.github.io/?url=https://github.com/Mephi78/freeCodeCamp/blob/main/1_ResponsiveWebdesign/1-1_SurveyForm/index.html)
-- <a href="https://html-preview.github.io/?url=https://github.com/Mephi78/freeCodeCamp/blob/main/1_ResponsiveWebdesign/1-1_SurveyForm/index.html" target="_blank">1-1 Survey Form</a>
 - 1-2 Tribute Page
 - 1-3 Technical Documentation Page
 - 1-4 Product Landing Page
