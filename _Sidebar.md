@@ -9,5 +9,5 @@
 ---
 
 <div align="center">
-<img alt="freeCodeCamp" src="https://raw.githubusercontent.com/freeCodeCamp/assets/master/assets/logos/banner1920.png" height="32">
+<a href="https://www.freecodecamp.org"><img alt="freeCodeCamp" src="https://raw.githubusercontent.com/freeCodeCamp/assets/master/assets/logos/banner1920.png" height="30"></a>
 </div>
