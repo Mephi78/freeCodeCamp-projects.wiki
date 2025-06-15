@@ -7,4 +7,7 @@
 🪁 [Bonus Projects](https://github.com/Mephi78/freeCodeCamp/wiki/2-Bonus-Projects)
 
 ---
-<img alt="freeCodeCamp" src="https://raw.githubusercontent.com/freeCodeCamp/assets/master/assets/logos/banner1920.png" height="20">
+
+<div align="center">
+<img alt="freeCodeCamp" src="https://raw.githubusercontent.com/freeCodeCamp/assets/master/assets/logos/banner1920.png" height="32">
+</div>
